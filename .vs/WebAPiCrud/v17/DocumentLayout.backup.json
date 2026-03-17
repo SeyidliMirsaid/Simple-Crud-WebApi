@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mirsaid\\source\\repos\\Matrix\\MatrixAcademy\\WebAPiCrud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE109807-2686-4689-AA64-50B89FCE2A01}|WebAPiCrud\\WebAPiCrud.csproj|c:\\users\\mirsaid\\source\\repos\\matrix\\matrixacademy\\webapicrud\\webapicrud\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE109807-2686-4689-AA64-50B89FCE2A01}|WebAPiCrud\\WebAPiCrud.csproj|solutionrelative:webapicrud\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE109807-2686-4689-AA64-50B89FCE2A01}|WebAPiCrud\\WebAPiCrud.csproj|c:\\users\\mirsaid\\source\\repos\\matrix\\matrixacademy\\webapicrud\\webapicrud\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE109807-2686-4689-AA64-50B89FCE2A01}|WebAPiCrud\\WebAPiCrud.csproj|solutionrelative:webapicrud\\entity\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Mirsaid\\source\\repos\\Matrix\\MatrixAcademy\\WebAPiCrud\\WebAPiCrud\\Entity\\Product.cs",
+              "RelativeDocumentMoniker": "WebAPiCrud\\Entity\\Product.cs",
+              "ToolTip": "C:\\Users\\Mirsaid\\source\\repos\\Matrix\\MatrixAcademy\\WebAPiCrud\\WebAPiCrud\\Entity\\Product.cs",
+              "RelativeToolTip": "WebAPiCrud\\Entity\\Product.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvw0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:06:03.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\Mirsaid\\source\\repos\\Matrix\\MatrixAcademy\\WebAPiCrud\\WebAPiCrud\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "WebAPiCrud\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\Mirsaid\\source\\repos\\Matrix\\MatrixAcademy\\WebAPiCrud\\WebAPiCrud\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "WebAPiCrud\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T02:05:22.9Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

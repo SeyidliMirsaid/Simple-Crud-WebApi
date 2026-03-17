@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAPiCrud", "WebAPiCrud\WebAPiCrud.csproj", "{FE109807-2686-4689-AA64-50B89FCE2A01}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FE109807-2686-4689-AA64-50B89FCE2A01}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FE109807-2686-4689-AA64-50B89FCE2A01}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FE109807-2686-4689-AA64-50B89FCE2A01}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FE109807-2686-4689-AA64-50B89FCE2A01}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D17B50D5-3E94-4C19-B8ED-FCF3198A17CC}
+	EndGlobalSection
+EndGlobal
