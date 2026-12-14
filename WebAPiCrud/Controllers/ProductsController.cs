@@ -117,6 +117,15 @@ namespace WebAPiCrud.Controllers
             selectedProduct.IsAvailable = pro.IsAvailable;
             return Ok(selectedProduct);
         }
+        
+        [HttpGet("{TitlePr}")]
+        public ActionResult<Product> Search(string TitlePr)
+        {
+            //var result = products.FirstOrDefault(b => b.Name.Equals(TitlePr, StringComparison.OrdinalIgnoreCase));
+        
+            var result = products.Where(b => b.Name.Contains(TitlePr, StringComparison.OrdinalIgnoreCase)).ToList();
+            return Ok(result);
+        }
     }
 }
 
